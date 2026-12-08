@@ -101,14 +101,3 @@ Setiap putaran hanya diuji pada pembicara ujinya (dari `splits.json`):
 | fold2 | spk03 |
 | fold3 | spk04 |
 | fold4 | spk05 |
-
-
-## Pengaturan yang bisa diubah
-
-| Argumen | Bawaan |
-|---|---|
-| `--lr` | 0.004 |
-| `--epochs` | 30 |
-| `--batch` | 8 |
-| `--folds` | semua |
-| `--model-args` | kosong |
